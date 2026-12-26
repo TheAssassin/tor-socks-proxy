@@ -1,6 +1,6 @@
 FROM alpine:3.24
 
-LABEL maintainer="Peter Dave Hello <hsu@peterdavehello.org>"
+LABEL maintainer="TheAssassin <theassassin@assassinate-you.net>"
 LABEL name="tor-socks-proxy"
 LABEL version="latest"
 
