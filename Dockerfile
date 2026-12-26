@@ -14,9 +14,9 @@ RUN echo '@edge https://dl-cdn.alpinelinux.org/alpine/edge/community' >> /etc/ap
 COPY --chown=tor:root torrc /etc/tor/
 
 HEALTHCHECK --timeout=10s --start-period=60s \
-    CMD curl --fail --socks5-hostname localhost:9150 -I -L 'https://protonmailrmez3lotccipshtkleegetolb73fuirgj7r4o4vfu7ozyd.onion' || exit 1
+    CMD curl --fail --socks5-hostname localhost:9050 -I -L 'https://protonmailrmez3lotccipshtkleegetolb73fuirgj7r4o4vfu7ozyd.onion' || exit 1
 
 USER tor
-EXPOSE 8853/udp 9150/tcp
+EXPOSE 8853/udp 9050/tcp
 
 CMD ["/usr/bin/tor", "-f", "/etc/tor/torrc"]
