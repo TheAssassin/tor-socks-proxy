@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL maintainer="TheAssassin <theassassin@assassinate-you.net>"
 LABEL name="tor-socks-proxy"
